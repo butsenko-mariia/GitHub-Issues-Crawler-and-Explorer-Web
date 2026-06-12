@@ -1,0 +1,88 @@
+
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    position: relative; 
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.back-btn {
+    position: absolute;
+    left: 0; 
+}
+
+.filters-panel {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    background-color: #fcfcfc;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+}
+
+.sharp-select {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    font-size: 14px;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+    flex: 1;
+}
+
+.sharp-select:focus {
+    border-color: #555;
+}
+
+.issues-table td {
+    vertical-align: middle;
+}
+
+.issue-number {
+    color: #666;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+.issue-title-link {
+    font-size: 15px;
+    color: #0969da; 
+    border-bottom: none;
+}
+
+.issue-title-link:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+.author-link {
+    color: #555;
+    font-weight: normal;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 0; 
+    border: 1px solid transparent;
+}
+
+.status-badge.open {
+    color: #2da44e;
+    border-color: #2da44e;
+    background-color: rgba(45, 164, 78, 0.05);
+}
+
+.status-badge.closed {
+    color: #8250df;
+    border-color: #8250df;
+    background-color: rgba(130, 80, 223, 0.05);
+}

@@ -1,0 +1,121 @@
+
+
+.back-btn-relative {
+    margin-right: 20px;
+}
+
+.issue-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.issue-title {
+    font-size: 26px;
+    color: #111;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.issue-number-large {
+    color: #888;
+    font-weight: normal;
+}
+
+.issue-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+    color: #555;
+    align-items: center;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.small-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.status-badge.large {
+    font-size: 14px;
+    padding: 6px 15px;
+    letter-spacing: 1px;
+}
+
+/* AI Summary Box */
+.ai-summary-box {
+    background-color: #f5f5f7;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-left: 4px solid #333; 
+}
+
+.ai-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.ai-summary-header h3 {
+    margin: 0;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ai-btn {
+    background-color: #1a1a1a;
+    padding: 8px 16px;
+}
+
+.ai-summary-content {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #222;
+    white-space: pre-wrap; 
+}
+
+.ai-summary-placeholder {
+    color: #666;
+    font-style: italic;
+    margin: 0;
+}
+
+.issue-body-box {
+    margin-top: 20px;
+}
+
+.issue-body-box h3 {
+    font-size: 18px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.issue-body-content {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    padding: 25px;
+    white-space: pre-wrap; 
+    overflow-x: auto; 
+}

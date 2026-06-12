@@ -1,0 +1,66 @@
+
+.author-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #fcfcfc;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.author-info-block h2 {
+    margin: 0 0 5px 0;
+    font-size: 24px;
+    color: #111;
+    letter-spacing: 0.5px;
+}
+
+.author-username {
+    margin: 0 0 20px 0;
+    color: #666;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+.author-stats-sidebar {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px 20px;
+    min-width: 250px;
+    box-shadow: 3px 3px 0px #ccc;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    font-size: 20px;
+    font-family: monospace;
+    color: #000;
+}
+
+.stat-sub-info {
+    font-size: 13px;
+    font-weight: 600;
+    border-top: 1px solid #eee;
+    padding-top: 8px;
+}
+
+.author-issues-section h3 {
+    font-size: 18px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #333;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    color: #111;
+}
